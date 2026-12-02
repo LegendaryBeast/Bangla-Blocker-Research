@@ -1,0 +1,2 @@
+# Keep the data files byte-identical (their SHA-256 is published).
+*.csv -text

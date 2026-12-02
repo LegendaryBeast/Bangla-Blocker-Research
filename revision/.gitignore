@@ -1,0 +1,11 @@
+results/kaggle_*/
+results/*.pt
+__pycache__/
+manuscript/
+submission_package/
+# reports that quote prompts of the restricted independent test set
+results/SUMMARY_cpu.md
+results/c7_independent_error_analysis.md
+
+# Audited Core labels and the known-issues list are released (IDs and labels only).
+!results/annotation_study/*.csv

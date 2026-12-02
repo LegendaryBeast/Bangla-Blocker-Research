@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this test set, please cite the BanglaBlocker paper and this dataset."
+type: dataset
+title: "BanglaBlocker Independent Test Set"
+version: 1.0.0
+date-released: 2026-12-01
+license: CC-BY-4.0
+doi: 10.5281/zenodo.24710662
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24710662
+    description: "Zenodo record of this dataset (v1.0.0)"
+abstract: >-
+  An evaluation-only test set of 450 application-layer security scenarios in four
+  parallel forms (Bangla, Banglish, code-mixed Bangla-English, English; 1,800 prompts)
+  for banking, healthcare, and e-commerce LLM applications. Each scenario is labelled
+  with a security intent (B0, S1-S6) and a routing decision (ALLOW, REVIEW, BLOCK).
+  Written by three people outside the BanglaBlocker project; companion to BanglaBlocker-Core.
+keywords:
+  - Bangla
+  - Banglish
+  - code-mixing
+  - prompt injection
+  - LLM security
+  - guardrails
+  - benchmark
+authors: &authors
+  - given-names: Tanzim Hasan
+    family-names: Prappo
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+  - given-names: Md Hasin
+    family-names: Anjum
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+  - given-names: Nahid
+    family-names: Gazi
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+  - given-names: Md. Rehanul
+    family-names: Bary
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+  - given-names: A.K.M. Fakhrul
+    family-names: Hossain
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+references:
+  - type: dataset
+    title: "BanglaBlocker-Core"
+    authors: *authors
+    doi: 10.5281/zenodo.23023123
+preferred-citation:
+  type: article
+  title: "BanglaBlocker: An Application-Layer Security-Intent Benchmark and In-Line Guardrail for Bangla, Banglish, and Code-Mixed LLM Applications"
+  authors: *authors
+  year: 2026
+  status: submitted

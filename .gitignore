@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Datasets (Private / Proprietary / Research Data)
+bangla-blocker-dataset/
+Raw_dataset/
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+
+# Model Checkpoints and Large Weights (Hosted on Hugging Face Hub)
+hf_models/banglablocker-base/
+hf_models/banglablocker-large/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Experimental execution dumps (>100MB)
+/Results/
+outputs/
+*.zip
+
+# Manuscript, Review Audits & Scratch Files (Excluded for Peer-Review Anonymity & Integrity)
+secbangla_elsarticle/
+elsarticle_template/
+JISA_submission_review.md
+RESULTS_INTEGRATION_PIPELINE.md
+check_banglablocker_base.ipynb
+test_bar_labels.py
+*.pdf
+
+# Revision: keep private, restricted, or not-yet-public material out of the public repository
+revision/manuscript/
+revision/submission_package/
+HCC_revision_plan_docs/
+Independent-annotator dataset/
+# embeddings and cached features of the restricted independent test set
+*.npz
+
+# The independent test set is restricted on Zenodo (access on request): its data files stay out of git.
+
+# Contain BanglaBlocker-Core prompt text (Core is available on request)
+scripts/apply_dataset_audit_fixes.py
+notebooks/archive/qwengard.ipynb
