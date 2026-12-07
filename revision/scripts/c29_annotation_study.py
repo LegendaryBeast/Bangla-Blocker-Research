@@ -338,7 +338,7 @@ for sname, short in [("Test sample (600)", "Held-out test sample (600)"), ("Trai
     d = sets[sname]; v = "Decision (3 classes)"
     dom_rows.append(f"{short} & {100 * agree(d, v, 'A–B'):.1f} & " + " & ".join(c2(K[(sname, v)][p]) for p in PAIRS) + f" & {c2(K[(sname, v, 'alpha3')])} \\\\")
 tab = [r"\begin{table*}[t]", r"\centering", r"\small", r"\setlength{\tabcolsep}{4pt}",
-       r"\caption{\rev{Independent double annotation of BanglaBlocker-Core: agreement between two annotators who are not authors (A: R.~Farabi; B: S.~Hassan) and with the original labels, on 750 scenarios (600 held-out test, 150 training; Section~\ref{sec:annotation}). Cohen's $\kappa$ per pair and Krippendorff's $\alpha$ over the three labels, with 95\% family-clustered bootstrap intervals. $^{a}$Linear weights for $\kappa$; ordinal metric for $\alpha$.}}",
+       r"\caption{\rev{Independent double annotation of BanglaBlocker-Core: agreement between two annotators who are not authors (A and B) and with the original labels, on 750 scenarios (600 held-out test, 150 training; Section~\ref{sec:annotation}). Cohen's $\kappa$ per pair and Krippendorff's $\alpha$ over the three labels, with 95\% family-clustered bootstrap intervals. $^{a}$Linear weights for $\kappa$; ordinal metric for $\alpha$.}}",
        r"\label{tab:annotation}",
        r"\begin{tabular}{@{}" + RC + "l " + (RC + "c") * 5 + "@{}}", r"\toprule",
        r"\textbf{Labels} & \textbf{Agree A--B (\%)} & \textbf{$\kappa$ A--B} & \textbf{$\kappa$ A--original} & \textbf{$\kappa$ B--original} & \textbf{$\alpha$ (A, B, original)} \\",
